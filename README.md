@@ -189,9 +189,10 @@ Only the Basic tier of the protocol is implemented. The Registrar extension and
 everything built on it (shadow mailboxes, real-email addressing) is not, and
 these Domains advertise `"registrar": false`.
 
-Every Domain does chat and calendar except acme.test, whose federation.json
-sets `"calendar": false`, so the end-to-end stories have a Domain whose users
-cannot be invited to a meeting (RFC 15.1).
+Every Domain does chat, calendar and tasks except acme.test, whose
+federation.json sets `"calendar": false` and `"tasks": false`, so the
+end-to-end stories have a Domain whose users cannot be invited to a meeting
+or given a task list (RFC 15.1, 16.1).
 
 `/config.json` is still a static file per Domain: it is client branding, and the
 backend has no opinion about it.

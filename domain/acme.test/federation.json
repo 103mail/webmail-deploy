@@ -10,5 +10,6 @@
   "maxEnvelopeBytes": 37748736,
   "maxAttachmentBytes": 26214400,
   "extraCaFile": "/etc/webmail/certs/webmail-local-ca.crt",
-  "calendar": false
+  "calendar": false,
+  "tasks": false
 }
